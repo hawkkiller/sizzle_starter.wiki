@@ -16,6 +16,11 @@
 - Title should start with a tag that contains the issue number(e.g. [#x(**x=issue number**)])
 - After the tag, there is a short explanation of what this commit changes. 
 
+## Milestones
+
+- Milestone in another word is "Release"
+- When all issues in milestones are closed, we create a release in GitHub(new tag with some sort of changelog and explanations)
+
 ## Branches
 
 - If you create a branch then this branch is associated with some issue.
