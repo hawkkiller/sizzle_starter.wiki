@@ -1,6 +1,6 @@
 ## Designing issues
 
-- Title should start with tag **[FR]** or **[BUG]** explaining the mission of this issue
+- Title should start with the tag **[FR]** or **[BUG]** explaining the mission of this issue
 - After the tag, words must be quoted with "`"
 - Description should show the idea. Why do you propose this issue, what should it solve or how is it useful(write use cases)?
 
@@ -9,7 +9,7 @@
 - Title should start with a tag that contains the issue number(e.g. [#x(x=issue number)])
 - After the tag, words must be quoted with "`"
 - In the description, there could be some explanation of what this PR exactly changes. 
-- In the description, there must be "Closes #x(x=issue number)
+- If this PR closes some issue, there must be "Closes #x(x=issue number)
 
 ## Designing commits
 
