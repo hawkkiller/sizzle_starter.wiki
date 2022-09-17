@@ -1,6 +1,6 @@
 ## Designing issues
 
-- Title should start with tag [FR] or [BUG] explaining the mission of this issue
+- Title should start with tag **[FR]** or **[BUG]** explaining the mission of this issue
 - After the tag, words must be quoted with "`"
 - Description should show the idea. Why do you propose this issue, what should it solve or how is it useful(write use cases)?
 
